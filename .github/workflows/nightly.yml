@@ -27,7 +27,7 @@ jobs:
       version: "${{ steps.meta.outputs.version }}"
       suffix: "${{ steps.meta.outputs.suffix }}"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - id: meta
         run: |
