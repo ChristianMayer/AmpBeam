@@ -79,7 +79,7 @@ jobs:
 
       - name: Upload AppImage packaging log
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ampbeam-appimage-log-${{ inputs.suffix }}
           path: /tmp/package-appimage.log
@@ -116,7 +116,7 @@ jobs:
             > /tmp/ampbeam-cli.log
           grep -q '^DCV' /tmp/ampbeam-cli.log
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: ampbeam-appimage-${{ inputs.suffix }}
           path: dist/AmpBeam-*.AppImage
@@ -271,7 +271,7 @@ jobs:
 
       - name: Upload APK packaging log
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ampbeam-apk-log-${{ inputs.suffix }}
           path: /tmp/package-apk.log
@@ -287,7 +287,7 @@ jobs:
           grep -q "package: name='org.ampbeam.app'" /tmp/ampbeam-badging.txt
           grep -q "native-code: 'arm64-v8a'" /tmp/ampbeam-badging.txt
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: ampbeam-apk-${{ inputs.suffix }}
           path: dist/AmpBeam-*.apk
